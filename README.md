@@ -10,100 +10,28 @@
   </p>
 </div>
 
-### Hello, I'm Toufiqul
+## About me
 
-I'm a **Computer Science & Engineering student at Southeast University, Bangladesh**, interested in backend engineering, full-stack web development and open-source software.
+I'm Toufiqul Islam, a Computer Science and Engineering student at Southeast University, Bangladesh. I focus on backend development with TypeScript, Node.js and PostgreSQL. I build REST APIs and contribute to open-source projects by reproducing bugs, testing behavior and improving documentation.
 
-I enjoy learning how real applications work—from data models and APIs to debugging, tests and clear documentation. My current focus is building stronger engineering fundamentals and improving my C++ problem-solving skills.
+## Backend projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [TaskFlow API](https://github.com/Toufiqul-27/taskflow-api) | Task API with authentication, per-user access, validation, pagination and an OpenAPI spec. | TypeScript, Express, Prisma, PostgreSQL |
+| [ApplyTrack](https://github.com/Toufiqul-27/applytrack-fullstack) | Job application tracker with a PostgreSQL-backed API, per-user records and a React dashboard. | TypeScript, Node.js, PostgreSQL, React |
+| [AgroLink BD](https://github.com/Toufiqul-27/Agro-Link-java-) | Student supply-chain project for agriculture and shared transport. | JavaFX, MySQL, Next.js |
 
-**Working with**
+<sub>These are learning projects. Some implementations used AI assistance. See each repository for setup and testing details.</sub>
 
-`C++` `Java` `SQL` `Git` `GitHub` `JavaFX` `MySQL`
+## Selected open-source contributions
 
-</td>
-<td width="50%" valign="top">
+| Contribution | What changed | Status |
+| --- | --- | --- |
+| [Neo.mjs #21027](https://github.com/neomjs/neo/pull/21027) | Added a CI comparison against the base branch to help identify pre-existing test failures. | Merged |
+| [synthdata #7](https://github.com/javvadivijayprasad/synthdata/pull/7) | Added a MySQL SQL download option. | Merged |
+| [Fastify CLI #935](https://github.com/fastify/fastify-cli/pull/935) | Waits for asynchronous ES module preloads before loading the application. | Open |
+| [node-postgres #3865](https://github.com/brianc/node-postgres/pull/3865) | Makes pool shutdown wait for client connections to close. | Open |
+| [Knex #6582](https://github.com/knex/knex/pull/6582) | Explains how reusing a query builder can execute an insert twice, verified with SQLite. | Open |
 
-**Learning through projects**
-
-`TypeScript` `React` `Node.js` `PostgreSQL` `Testing` `REST APIs`
-
-</td>
-</tr>
-</table>
-
-### Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[AgroLink BD](https://github.com/Toufiqul-27/Agro-Link-java-)**  
-*Agriculture & shared transport*
-
-A student supply-chain project with an original JavaFX/MySQL application and an evolving Next.js web MVP.
-
-<sub>`Java` · `JavaFX` · `MySQL` · `Next.js`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[TaskFlow API](https://github.com/Toufiqul-27/taskflow-api)**  
-*Backend development practice*
-
-An authenticated task-management API with owner-scoped CRUD, validation, pagination and API documentation.
-
-<sub>`TypeScript` · `Express` · `Prisma` · `PostgreSQL`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[ApplyTrack](https://github.com/Toufiqul-27/applytrack-fullstack)**  
-*Full-stack learning project*
-
-A job-application tracker featuring accounts, status updates, filtering and a PostgreSQL-backed API.
-
-<sub>`React` · `Node.js` · `PostgreSQL`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[GitHub Insights](https://github.com/Toufiqul-27/github-insights-dashboard)**  
-*Frontend & API integration*
-
-A responsive public-repository explorer with search, sorting, pagination and language summaries.
-
-<sub>`React` · `TypeScript` · `GitHub API`</sub>
-
-</td>
-</tr>
-</table>
-
-<sub>These projects are learning work, and some recent implementations were AI-assisted. Local verification, deployment and deeper integration testing are ongoing; repository code should not be treated as production-ready.</sub>
-
-### Open source
-
-I learn by reading existing code, writing tests, following contribution guidelines and responding to review feedback.
-
-| Contribution | Work | Status |
-| :-- | :-- | :-- |
-| [Neo.mjs · PR #20191](https://github.com/neomjs/neo/pull/20191) | Toast manager unit-test coverage | **Merged** |
-| [synthdata · PR #7](https://github.com/javvadivijayprasad/synthdata/pull/7) | Add MySQL SQL download support | **Merged** |
-| [regexpp · PR #220](https://github.com/eslint-community/regexpp/pull/220) | Character-class range validation fix | In review |
-
-### What I'm focusing on
-
-- Building and understanding APIs, databases and practical web applications.
-- Writing better tests, documentation and maintainable code.
-- Strengthening C++ data structures, algorithms and technical communication.
-
----
-
-<div align="center">
-  <sub>Build thoughtfully · Test carefully · Keep learning</sub>
-</div>
+[View all my open-source pull requests](https://github.com/pulls?q=is%3Apr+author%3AToufiqul-27+-user%3AToufiqul-27)
