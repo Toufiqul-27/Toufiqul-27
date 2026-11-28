@@ -55,7 +55,7 @@ JWT authentication, owner-scoped task operations, Zod validation, filtered pagin
 
 `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Vitest`
 
-[Explore the code →](https://github.com/Toufiqul-27/taskflow-api) · [API specification →](https://github.com/Toufiqul-27/taskflow-api/blob/main/docs/openapi.yaml)
+[Explore the code →](https://github.com/Toufiqul-27/taskflow-api) · [API specification →](https://github.com/Toufiqul-27/taskflow-api/blob/main/docs/openapi.yaml) · [Contribute a pagination example →](https://github.com/Toufiqul-27/taskflow-api/issues/1)
 
 ---
 
