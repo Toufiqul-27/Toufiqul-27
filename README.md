@@ -8,17 +8,14 @@ Computer Science and Engineering student at Southeast University in Dhaka, Bangl
 
 ## Selected projects
 
-**TaskFlow API** · TypeScript, Express, PostgreSQL  
-Built a multi-user REST API that scopes task reads and writes to the authenticated user. Clients can filter and paginate results using endpoints documented in OpenAPI. [Source](https://github.com/Toufiqul-27/taskflow-api) · [OpenAPI specification](https://github.com/Toufiqul-27/taskflow-api/blob/main/docs/openapi.yaml) <!-- Live demo: add verified URL -->
+| Project | Engineering focus |
+| --- | --- |
+| **[TaskFlow API](https://github.com/Toufiqul-27/taskflow-api)** | TypeScript REST API for private task lists. Express authenticates requests, and Prisma queries scope reads and writes to the task owner. [OpenAPI spec](https://github.com/Toufiqul-27/taskflow-api/blob/main/docs/openapi.yaml) · [API walkthrough](https://github.com/Toufiqul-27/taskflow-api#quick-api-walkthrough) |
+| **[ApplyTrack](https://github.com/Toufiqul-27/applytrack-fullstack)** | React dashboard for tracking job applications from submission to offer. An Express API uses parameterized PostgreSQL queries to search each user's records. [Endpoints](https://github.com/Toufiqul-27/applytrack-fullstack#api-endpoints) |
+| **[AgroLink BD](https://github.com/Toufiqul-27/Agro-Link-java-)** | Agricultural marketplace and shared transport booking. The web pilot uses Next.js and Supabase PostgreSQL for role-based access and capacity booking. The repo also includes the original JavaFX/MySQL desktop app. [Web setup](https://github.com/Toufiqul-27/Agro-Link-java-/tree/main/web) |
+| **[Muslimverse](https://github.com/Toufiqul-27/muslimverse)** | Bengali-first publishing prototype for Islamic history. Contributors submit articles or audio with references. Server-side roles control who can review and publish each submission. [Run locally](https://github.com/Toufiqul-27/muslimverse#quick-start) |
 
-**ApplyTrack** · React, TypeScript, PostgreSQL  
-Connected a React dashboard to a PostgreSQL-backed API so each user can record job applications, search their records and filter by hiring stage. [Source](https://github.com/Toufiqul-27/applytrack-fullstack) <!-- Live demo: add verified URL -->
-
-**Muslimverse** · Node.js, SQLite, HTML  
-Built a Bengali-first Islamic history encyclopedia prototype where contributors submit writing, audio and references. Server-side roles separate editorial review from publication. [Source](https://github.com/Toufiqul-27/muslimverse) <!-- Live demo: add verified URL -->
-
-**AgroLink BD** · Java, JavaFX, MySQL  
-Developed a student desktop project that pairs a JavaFX interface with MySQL to explore shared transport for agricultural suppliers. [Source](https://github.com/Toufiqul-27/Agro-Link-java-) <!-- Live demo: add verified walkthrough URL -->
+<!-- Live demo links: add each verified deployment beside its project. -->
 
 ## Open-source contributions
 
